@@ -1,0 +1,45 @@
+{
+  // More info: https://aka.ms/tsconfig
+  "compilerOptions": {
+    // ==== File layout ====
+    "rootDir": ".",
+    "outDir": "./dist",
+
+    // ==== Environment (Node + ESM) ====
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",
+
+    // Add Jasmine + Node typings for specs
+    "types": ["jasmine", "node"],
+
+    // If you use DOM APIs in code, also add: "lib": ["ES2022", "DOM"]
+
+    // ==== Outputs ====
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // ==== Strictness ====
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // ==== Module/style hygiene ====
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noUncheckedSideEffectImports": true,
+
+    // Interop & quality-of-life
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "noEmitOnError": true
+
+    // If you're writing React components in this repo, keep:
+    // "jsx": "react-jsx"
+  },
+  "include": ["src", "spec"],
+  "exclude": ["dist", "node_modules"]
+}

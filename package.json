@@ -1,0 +1,22 @@
+{
+  "name": "currency-operations-lib",
+  "version": "1.0.0",
+  "type": "module",                       
+  "main": "./dist/index.js",              
+  "exports": "./dist/index.js",       
+  "types": "./dist/index.d.ts",    
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && jasmine --config=spec/support/jasmine.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/jasmine": "^5.1.9",
+    "@types/node": "^24.3.1",
+    "jasmine": "^5.10.0",
+    "typescript": "^5.9.2"
+  }
+}
